@@ -1,5 +1,11 @@
 # morse_app-android
 
+<a href="https://f-droid.org/packages/com.rogeriodocarmo.morse/">
+  <img alt="Get it on F-Droid" src="https://f-droid.org/badge/get-it-on.png" height="60"></a>
+
+F-Droid builds [OmniMorse](https://f-droid.org/packages/com.rogeriodocarmo.morse/) from
+this repository, from source, and publishes it with F-Droid's own signature.
+
 **Auto-generated build mirror. Do not edit directly — changes will be overwritten.**
 
 This repository holds a buildable snapshot of the Android/Gradle project for
